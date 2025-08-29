@@ -13,6 +13,7 @@
 body {
     font-size: 18px;
     overflow-x: hidden;
+    width: 100%;
 }
 .attribution {
     font-size: 11px;
@@ -60,16 +61,18 @@ li {
     font-weight: 700;
     font-style: normal;
 }
-.custom-header {
+.custom-header,
+.custom-section-1,
+.custom-section-2 {
     height: calc(100vh - 80px);
+}
+.custom-header {
     background-color: var(--color-gray-50);
 }
 .custom-section-1 {
-    height: calc(100vh);
     background-color: var(--color-gray-100);
 }
 .custom-section-2 {
-    height: calc(100vh);
     background-color: var(--color-gray-50);
 }
 h1 {
@@ -77,7 +80,7 @@ h1 {
 }
 p {
     color: var(--color-gray-600);
-    font-size: small;
+    font-size: 0.8rem;
 }
 .req-btn {
     background: linear-gradient(20deg, var(--color-cyan-400), var(--color-green-500));
@@ -88,9 +91,16 @@ p {
 .card {
     border: none;
     background-color: rgba(0, 0, 0, 0);
-    border-radius: 5px;
+    border-radius: 10px;
 }
 .card-body {
     margin-top: 10px;
     padding: 24px;
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+footer {
+    background-color: var(--color-blue-950);
 }
